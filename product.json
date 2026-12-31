@@ -1,0 +1,124 @@
+{
+  "name": "LandingForge",
+  "shortName": "Landing",
+  "tagline": "Landing page builder, local-first",
+  "description": "Build a landing page from self-built blocks — hero, features, CTA, FAQ, testimonials, and more — edit text, colours, and spacing, preview at desktop and mobile widths, and export a static HTML page or a ZIP. Every block and theme is self-built (no Webflow, Framer, or Carrd asset is reused). Local-first: no servers, no accounts, no telemetry. Free tier exports up to 3 pages per month with a small corner badge. Pro is a one-time $49.",
+  "theme": "#0f766e",
+  "category": "Productivity",
+  "price": 49,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "landing",
+  "free": {
+    "text": "Up to 3 page exports per month, all themes and the core block library, with a small LandingForge corner badge",
+    "aiLimit": "3 exports per month"
+  },
+  "pro": {
+    "text": "Unlimited exports, no badge, brand kits, block template packs, and a one-click GitHub Pages guide",
+    "price": "$49 once"
+  },
+  "features": [
+    "Block library — eight self-built blocks: hero, features, CTA, FAQ, testimonial, pricing, footer, and gallery",
+    "Five self-built preset themes — clean, dark, coral, forest, and slate — no Webflow, Framer, or Carrd asset is reused",
+    "Property editing: text, colours, spacing, and links; changes apply instantly",
+    "Responsive preview at desktop and mobile widths",
+    "Static HTML export with inline CSS — the page opens directly in a browser (Free tier: up to 3 per month, with a corner badge)",
+    "ZIP export (Pro)",
+    "Five brand kits — colour and font combos applied globally (Pro)",
+    "Block template packs — five scenario packs for webinar, launch, waitlist, event, and product (Pro)",
+    "A one-click GitHub Pages publishing guide (Pro)",
+    "Save pages to local storage and reload them any time",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Templates",
+      "value": "All blocks, themes, and brand kits are self-built for LandingForge; no Webflow, Framer, or Carrd asset is reused or resold"
+    },
+    {
+      "label": "Export",
+      "value": "Exports a static HTML page (inline CSS) or a ZIP; the page opens directly in a browser"
+    },
+    {
+      "label": "Payments",
+      "value": "Pro is a one-time payment through our payment provider (Paddle); the license key is verified by our license service (a Cloudflare Worker)"
+    },
+    {
+      "label": "Price",
+      "value": "$49 one-time (Pro); Free tier with up to 3 page exports per month"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry; pages are built and exported on your device"
+    }
+  ],
+  "comparison": {
+    "title": "LandingForge vs subscription page builders",
+    "headers": [
+      "LandingForge",
+      "Subscription page builders"
+    ],
+    "rows": [
+      [
+        "$49 once",
+        "$15+/month"
+      ],
+      [
+        "Static HTML, local export",
+        "Cloud-hosted sites"
+      ],
+      [
+        "100% on-device",
+        "Account required"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "What can I build with LandingForge?",
+      "a": "A product or event landing page. You pick self-built blocks — hero, features, CTA, FAQ, testimonial, pricing, footer, and gallery — edit their text, colours, spacing, and links, preview at desktop and mobile widths, and export a static HTML page or a ZIP."
+    },
+    {
+      "q": "Where do the templates come from?",
+      "a": "All blocks, themes, and brand kits are built by us for LandingForge. We do not reuse or resell assets from Webflow, Framer, Carrd, or any other tool."
+    },
+    {
+      "q": "What does the export produce?",
+      "a": "A single static HTML page with inline CSS that opens directly in a browser, or a ZIP of the same. Export is local — nothing is uploaded. Pro includes a step-by-step guide to publish it to GitHub Pages."
+    },
+    {
+      "q": "Is there AI generation?",
+      "a": "No. LandingForge is block-driven and fully local. There is no AI generation step."
+    },
+    {
+      "q": "What is the free limit?",
+      "a": "The free tier exports up to 3 pages per month with a small corner badge, across all themes and the core block library. Pro removes the limit and badge and adds brand kits, block template packs, and the GitHub Pages guide."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$49 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + static HTML export + fully on-device building, with no subscription, no cloud account, and no AI requirement.",
+  "keywords": [
+    "landing page",
+    "landing page builder",
+    "landing page template",
+    "landing page maker",
+    "html",
+    "static site",
+    "local",
+    "offline",
+    "privacy",
+    "product page",
+    "event page"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "LandingForge: landing page builder, built locally, $49 once.",
+  "ai": "",
+  "crossLinks": []
+}
