@@ -1,0 +1,43 @@
+{
+  "name": "LandingForge",
+  "modules": [
+    "db",
+    "landingforge",
+    "pro"
+  ],
+  "primaryTab": "landingforge",
+  "modulesCfg": {
+    "db": {
+      "name": "landingforge",
+      "version": 1,
+      "stores": [
+        {
+          "name": "pages",
+          "keyPath": "id",
+          "indexes": [
+            {
+              "name": "updatedAt",
+              "keyPath": "updatedAt"
+            }
+          ]
+        },
+        {
+          "name": "themes",
+          "keyPath": "id"
+        }
+      ]
+    },
+    "landingforge": {
+      "freeExportLimit": 3
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "",
+  "proKey": "landingforge",
+  "proPrice": "49",
+  "about": {
+    "name": "LandingForge",
+    "body": "<p>LandingForge is a local-first landing page builder. You pick self-built blocks — hero, features, CTA, FAQ, testimonial, pricing, footer, and gallery — edit their text, colours, spacing, and links, preview at desktop and mobile widths, and export a static HTML page or a ZIP. All data stays on your device. No servers, no accounts, no telemetry, and no AI generation.</p><h3>Blocks and templates</h3><p>All blocks, themes, and brand kits are self-built for LandingForge. We do not reuse or resell assets from Webflow, Framer, Carrd, or any other tool.</p><h3>Payments and license</h3><p>Pro is a one-time payment through our payment provider (Paddle). The license key is checked by our license verification service (a Cloudflare Worker). Your key is not stored beyond that verification.</p><h3>Limits</h3><p>The free tier exports up to 3 pages per month with a small corner badge, across all themes and the core block library. Pro is a one-time payment that unlocks unlimited exports, no badge, brand kits, block template packs, and a one-click GitHub Pages guide.</p>"
+  }
+}
